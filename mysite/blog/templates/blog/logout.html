@@ -1,0 +1,24 @@
+{% extends "blog/base.html" %}
+{% block title %}Logout - MyBlog{% endblock %}
+{% block content %}
+<div class="d-flex justify-content-center align-items-center" style="height:70vh;">
+  <div class="card shadow-lg p-4 text-center" 
+       style="max-width: 400px; border-radius: 20px; background: #0d1117; color: #fff; box-shadow: 0 0 25px rgba(0,255,200,0.8);">
+    
+    <h2 class="mb-3" style="font-family: 'Orbitron', sans-serif; color: #00ffc8;">
+      You’ve been logged out
+    </h2>
+    <p class="mb-4">We hope to see you back soon!</p>
+    
+    <a href="{% url 'login' %}" class="btn btn-lg w-100" 
+       style="background: #00ffc8; color: #0d1117; border-radius: 12px; font-weight: bold; box-shadow: 0 0 10px #00ffc8;">
+        Login Again
+    </a>
+    
+    <a href="{% url 'blog:post_list' %}" class="btn btn-lg w-100 mt-3" 
+       style="background: transparent; border: 2px solid #00ffc8; color: #00ffc8; border-radius: 12px;">
+        Back to Home
+    </a>
+  </div>
+</div>
+{% endblock %}
